@@ -43,17 +43,17 @@ Given up: letting the model "figure out" the rules, which would be harder to tru
 Invented company and people (Finnish names), no real systems, no paid APIs, no card on file.
 Claude runs through Onni's existing subscription.
 
-## 007 Bridge and runner in TypeScript (Proposed)
+## 007 Bridge and runner in TypeScript (Accepted 3.12.2026)
 
 Same language as the Fluent code; the official MCP SDK is TypeScript-first; job ads ask for it.
 Alternative: Python, Onni's strongest language.
 
-## 008 English UI, Finnish demo names (Proposed)
+## 008 English UI, Finnish demo names (Accepted 3.12.2026)
 
 Sofigate works in six countries and ServiceNow customers run in English.
 Alternative: Finnish UI like Vuorovahti.
 
-## 009 MIT license (Proposed)
+## 009 MIT license (Accepted 3.12.2026)
 
 Like Monivahti: the point is a reusable kit, and stage 14 opens it up.
 Alternative: all rights reserved like Vuorovahti, while it's mainly for applications.

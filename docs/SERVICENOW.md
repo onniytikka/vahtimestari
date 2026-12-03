@@ -22,6 +22,25 @@ adds to this file instead of guessing APIs; anything not backed by a source is m
 | Workspaces and UI Builder | Approver workspace | 5 | [UI Builder and workspaces](https://www.servicenow.com/docs/r/zUlSbxoxKPAWFDGUdAoSCw/PkULfqbtMIrdOlmQUzBdoQ) |
 | AI Control Tower, Action Fabric | What stages 3, 11 and 13 model and later adopt | 13 | [AI Control Tower](https://www.servicenow.com/docs/r/intelligent-experiences/ai-control-tower/exploring-ai-control-tower.html), [Action Fabric explained](https://www.servicenow.com/community/now-assist-articles/action-fabric-mcp-server-mcp-client-and-a2a-explained/ta-p/3557794) |
 
+## ServiceNow SDK
+
+Sources: [SDK docs](https://servicenow.github.io/sdk/), [getting started](https://servicenow.github.io/sdk/getting-started),
+[CLI reference](https://servicenow.github.io/sdk/cli). Checked against `--help` of 4.14.0.
+
+- Version 4.14.0, pinned. Needs Node.js 20+ and npm. Run with `npx @servicenow/sdk@4.14.0`, no
+  global install; after `init` the SDK is a dev dependency of `servicenow/`.
+- `auth --add <instance-url> --type basic|oauth --alias <alias>` stores a credential; `--list`,
+  `--use <alias>` (default), `--delete <alias>`. Basic prompts for username and password; oauth
+  uses a browser code grant. Credentials are encrypted (AES-256-GCM) in
+  `~/.now-sdk/credentials.enc`; only the key is in the OS credential manager. Override the folder
+  with `SN_SDK_CREDENTIALS_DIR`. Nothing goes in the repo.
+- `init --app-name --package-name --scope-name`: a new app needs no auth (only `--from` does).
+  The scope must start with the instance's company code (`x_<code>_...`, system property
+  `sn_appauthor.all_company_keys`) or `install` fails, and is at most 18 characters.
+- `build` compiles the app; `install --auth <alias>` installs it. `install` doesn't rebuild, so
+  always build first.
+- `query <table> -q <encoded query> -f <fields>` reads records over the Table API (SDK 4.8+).
+
 ## Limits of the free instance
 
 - No Now Assist or AI Agent Studio: they can't be activated on PDIs

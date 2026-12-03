@@ -66,4 +66,4 @@ All data is fictional. No paid APIs; it runs on a free developer instance.
 
 ## License
 
-To be decided (see docs/AGENDA.md).
+MIT, see [LICENSE](LICENSE).

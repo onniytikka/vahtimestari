@@ -67,9 +67,11 @@ Goal: a repo, a developer instance and the tools, before any code.
 - [x] Onni: ServiceNow Developer Program account and a personal developer instance (PDI) on the
       latest release: dev495448, Brazil (3.12.2026). Instance URL in `.env`.
 - [x] Onni: first login; instance time zone set to Europe/Helsinki (3.12.2026).
-- [ ] Onni: `git init`, first commit, public GitHub repo `onniytikka/vahtimestari`, push.
-- [ ] Onni: answer the open decisions in AGENDA.md (bridge language, UI language, license).
-- [ ] Node.js LTS and the ServiceNow SDK (`@servicenow/sdk`); `now-sdk auth` against the PDI.
+- [x] Onni: `git init`, first commit, public GitHub repo `onniytikka/vahtimestari`, push (3.12.2026).
+- [x] Onni: answer the open decisions in AGENDA.md (bridge language, UI language, license):
+      TypeScript, English, MIT (3.12.2026; DECISIONS 007-009).
+- [x] Node.js LTS and the ServiceNow SDK (`@servicenow/sdk`); `now-sdk auth` against the PDI
+      (3.12.2026: Node 24.11, SDK 4.14.0 pinned via npx, basic auth alias `pdi`).
 - [ ] `now-sdk init` in `servicenow/`; build and install the empty scoped app.
 
 Done when: an empty scoped app built from this repo shows up on the PDI.

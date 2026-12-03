@@ -59,11 +59,16 @@ Definition of done: works on the PDI, has tests (including the failure case), th
 
 # Commands
 Filled in during stage 0 with what actually worked (SDK auth, build, install; bridge tests).
-Until then there is no code to run.
+The SDK is pinned: `npx @servicenow/sdk@4.14.0 <command>` (Node 20+).
+- Auth (Onni, in his own terminal: the prompts don't work through `!`):
+  `npx @servicenow/sdk@4.14.0 auth --add https://dev495448.service-now.com --type basic --alias pdi`
+- Check: `npx @servicenow/sdk@4.14.0 auth --list`, then a read that proves the login works:
+  `npx @servicenow/sdk@4.14.0 query sys_properties -q "name=sn_appauthor.all_company_keys" -f name,value --auth pdi`
 
 # Conventions
-- Scope prefix: decided at `now-sdk init`; record it here.
-- English for code, comments, docs and (proposed) the UI; Finnish names in demo data.
+- Scope prefix: decided at `now-sdk init`; record it here. The PDI's company code is `2327751`
+  (`sn_appauthor.all_company_keys`), so the scope is `x_2327751_...`, at most 18 characters.
+- English for code, comments, docs and the UI (DECISIONS 008); Finnish names in demo data.
 - Times: the instance runs in Europe/Helsinki; visits use local wall-clock time as in Vuorovahti.
 - Anything changed on the instance by hand is synced back into `servicenow/` before a commit.
 
