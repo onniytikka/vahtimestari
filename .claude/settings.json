@@ -1,0 +1,39 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git status *)",
+      "Bash(git diff *)",
+      "Bash(git log *)",
+      "Bash(git show *)",
+      "Bash(npm test *)",
+      "Bash(npm run build *)",
+      "Bash(npx tsc *)",
+      "PowerShell(git status *)",
+      "PowerShell(git diff *)",
+      "PowerShell(git log *)",
+      "PowerShell(git show *)",
+      "PowerShell(npm test *)",
+      "PowerShell(npm run build *)",
+      "PowerShell(npx tsc *)"
+    ],
+    "ask": [
+      "Bash(git commit *)",
+      "Bash(git push *)",
+      "Bash(npm install *)",
+      "Bash(now-sdk install *)",
+      "Bash(npx now-sdk install *)",
+      "PowerShell(git commit *)",
+      "PowerShell(git push *)",
+      "PowerShell(npm install *)",
+      "PowerShell(now-sdk install *)",
+      "PowerShell(npx now-sdk install *)"
+    ],
+    "deny": [
+      "Read(./.env)",
+      "Bash(git push --force *)",
+      "PowerShell(git push --force *)",
+      "Bash(now-sdk auth *)",
+      "PowerShell(now-sdk auth *)"
+    ]
+  }
+}
